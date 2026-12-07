@@ -25,5 +25,5 @@
 ---
 
 ### 📌 Proyectos Destacados
-- ⚛️ **[Quantum Circuit Playground](../quantum-circuit-playground):** Simulador interactivo de circuitos cuánticos, vector de estado en notación de Dirac y Esfera de Bloch (`FastAPI` + `NumPy` + **115 pruebas unitarias**).
-- 📚 **[Biblioteca Digital de Física](../Biblioteca-Fisica):** Plataforma web educativa auditada y desplegada sobre infraestructura Zero Trust en Docker con WAF ModSecurity.
+- ⚛️ **[Quantum Circuit Playground](/D-D-SanchezVillafane17/quantum-circuit-playground):** Simulador interactivo de circuitos cuánticos, vector de estado en notación de Dirac y Esfera de Bloch (`FastAPI` + `NumPy` + **115 pruebas unitarias**).
+- 📚 **[Biblioteca Digital de Física](/D-D-SanchezVillafane17/Biblioteca-Fisica):** Plataforma web educativa auditada y desplegada sobre infraestructura Zero Trust en Docker con WAF ModSecurity.
