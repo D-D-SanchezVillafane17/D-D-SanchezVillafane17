@@ -21,9 +21,9 @@
 
 | Área | Tecnologías y Herramientas |
 | :--- | :--- |
-| **Lenguajes** | `Python` · `JavaScript (ES6+)` · `HTML5` · `CSS3` · `Bash` · `SQL` |
-| **Backend & Ciencia** | `FastAPI` · `NumPy` · `Pytest` · `Pydantic` · `REST APIs` |
-| **DevOps & Seguridad** | `Docker` · `Ubuntu Server` · `Nginx Proxy Manager` · `ModSecurity WAF` · `GitHub Actions (CI/CD)` |
+| **Sistemas & Infraestructura** | `Ubuntu Server` · `Linux CLI / Bash` · `Docker & Compose` · `Nginx Proxy Manager` · `Portainer` · `Redes & SSL` |
+| **Ciberseguridad & CI/CD** | `Zero Trust` · `ModSecurity WAF (OWASP)` · `Hardening de Contenedores` · `GitHub Actions` · `Git` |
+| **Lenguajes & Backend** | `Python` · `FastAPI` · `NumPy` · `Pytest` · `Pydantic` · `JavaScript (ES6+)` · `HTML5 / CSS3` · `SQL` | 
 
 ---
 
