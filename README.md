@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>¡Hola! Soy Denzhel Villafane 👋</h1>
+  <h1>¡Hola! Soy Denzhel Villafane <+|:v/ </h1>
   <p><b>Estudiante de Ingeniería de Sistemas e Informática | Ciberseguridad & DevOps | Computación Cuántica</b></p>
   <p>🎹 Pianista · 🎨 Pintor de paisajes · ⚛️ Apasionado por la Física y la Computación Cuántica</p>
 </div>
