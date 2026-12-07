@@ -2,7 +2,10 @@
   <h1>¡Hola! Soy Denzhel Villafane &lt;+|:v/</h1>
   <p><b>Estudiante de Ingeniería de Sistemas e Informática | Infraestructura Linux &amp; Ciberseguridad | Computación Cuántica</b></p>
   <p>🎹 Pianista · 🎨 Pintor de paisajes · ⚛️ Apasionado por la Física y la Computación Cuántica</p>
-  "0.62 × 10<sup>-39</sup>"
+  <p>
+  <code>✦ "0.62 × 10<sup>-39</sup>" ✦</code>
+  </p>
+
 
 </div>
 
