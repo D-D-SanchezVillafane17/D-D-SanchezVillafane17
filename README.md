@@ -20,7 +20,7 @@
 ### 🌌 Más allá del código: El Universo, el Arte y la Música
 - 🪐 **Fascinación por el Cosmos:** Me apasiona todo lo que tiene que ver con el universo —cómo funciona, qué existió en sus orígenes y qué mundos pueden existir más allá—, con un interés especial en los **planetas** y la astrofísica.
 - 🎼 **Música y Arte:** En mi tiempo libre disfruto tocar el **piano** y **pintar paisajes**, conectando la lógica y las matemáticas con la creatividad visual y sonora.
-- 
+
 
 <img width="1920" height="1080" alt="Espacio" src="https://github.com/user-attachments/assets/d6b381f5-1a26-4b67-be08-e8503492ecaf" />
 
